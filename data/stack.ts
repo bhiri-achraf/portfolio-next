@@ -1,0 +1,71 @@
+import { FaAws } from "react-icons/fa";
+import {
+  SiAngular,
+  SiDocker,
+  SiEspressif,
+  SiFirebase,
+  SiFlask,
+  SiFlyway,
+  SiJsonwebtokens,
+  SiMongodb,
+  SiMqtt,
+  SiNestjs,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiNpm,
+  SiOpenjdk,
+  SiPostgresql,
+  SiPython,
+  SiReact,
+  SiReactivex,
+  SiSpringboot,
+  SiSpringsecurity,
+  SiTailwindcss,
+  SiTypescript,
+  SiVitest,
+} from "react-icons/si";
+import type { IStackItem } from "@/types";
+
+/** Every tech with a logo, looked up by name (carousel + project cards) */
+export const techIcons: Record<string, IStackItem> = Object.fromEntries(
+  [
+    { name: "Java", icon: SiOpenjdk, color: "#ED8B00" },
+    { name: "Spring Boot", icon: SiSpringboot, color: "#6DB33F" },
+    { name: "Spring Security", icon: SiSpringsecurity, color: "#6DB33F" },
+    { name: "NestJS", icon: SiNestjs, color: "#E0234E" },
+    { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
+    { name: "Flyway", icon: SiFlyway, color: "#CC0200" },
+    { name: "JWT", icon: SiJsonwebtokens, color: "#000000" },
+    { name: "Angular", icon: SiAngular, color: "#DD0031" },
+    { name: "Next.js", icon: SiNextdotjs, color: "#000000" },
+    { name: "React", icon: SiReact, color: "#61DAFB" },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+    { name: "Tailwind", icon: SiTailwindcss, color: "#06B6D4" },
+    { name: "Docker", icon: SiDocker, color: "#2496ED" },
+    { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
+    { name: "RxJS", icon: SiReactivex, color: "#B7178C" },
+    { name: "Firebase", icon: SiFirebase, color: "#DD2C00" },
+    { name: "Vitest", icon: SiVitest, color: "#6E9F18" },
+    { name: "Python", icon: SiPython, color: "#3776AB" },
+    { name: "Flask", icon: SiFlask, color: "#000000" },
+    { name: "MQTT", icon: SiMqtt, color: "#660066" },
+    { name: "ESP32", icon: SiEspressif, color: "#E7352C" },
+    { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
+    { name: "npm", icon: SiNpm, color: "#CB3837" },
+    { name: "AWS", icon: FaAws, color: "#FF9900" },
+  ].map((item) => [item.name, item]),
+);
+
+// Carousel, ordered backend -> frontend -> tools
+export const stack: IStackItem[] = [
+  "Java",
+  "Spring Boot",
+  "NestJS",
+  "PostgreSQL",
+  "Angular",
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Tailwind",
+  "Docker",
+].map((name) => techIcons[name]);
