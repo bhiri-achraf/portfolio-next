@@ -20,6 +20,7 @@ export const projects: IProject[] = [
     mainTech: "Angular",
     stack: ["Angular", "TypeScript", "Tailwind"],
     repoUrl: "https://github.com/bhiri-achraf/ecommerce-back-office",
+    liveUrl: "https://admin.207-11-163-143.sslip.io",
   },
   {
     title: "E-commerce Store",
@@ -30,6 +31,7 @@ export const projects: IProject[] = [
     mainTech: "Next.js",
     stack: ["Next.js", "React", "TypeScript", "Tailwind"],
     repoUrl: "https://github.com/bhiri-achraf/ecommerce-storefront",
+    liveUrl: "https://shop.207-11-163-143.sslip.io",
   },
   {
     title: "Drive API",
@@ -50,5 +52,6 @@ export const projects: IProject[] = [
     mainTech: "Angular",
     stack: ["Angular", "TypeScript", "Tailwind"],
     repoUrl: "https://github.com/bhiri-achraf/drive-front",
+    liveUrl: "https://drive.207-11-163-143.sslip.io",
   },
 ];
