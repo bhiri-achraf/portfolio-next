@@ -29,6 +29,26 @@ export const projects: IProject[] = [
     kind: "frontend",
     mainTech: "Next.js",
     stack: ["Next.js", "React", "TypeScript", "Tailwind"],
-    inProgress: true,
+    repoUrl: "https://github.com/bhiri-achraf/ecommerce-storefront",
+  },
+  {
+    title: "Drive API",
+    description:
+      "Cloud storage backend: folders, uploads with versions, sharing by role, invitations and share links, trash, comments and activity, with search inside PDFs and pictures.",
+    year: 2026,
+    kind: "backend",
+    mainTech: "Spring Boot",
+    stack: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "Docker"],
+    repoUrl: "https://github.com/bhiri-achraf/drive",
+  },
+  {
+    title: "Drive App",
+    description:
+      "File manager for the Drive API: grid and list views, drag and drop uploads, previews, sharing dialogs, versions and activity.",
+    year: 2026,
+    kind: "frontend",
+    mainTech: "Angular",
+    stack: ["Angular", "TypeScript", "Tailwind"],
+    repoUrl: "https://github.com/bhiri-achraf/drive-front",
   },
 ];
