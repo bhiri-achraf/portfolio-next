@@ -54,4 +54,25 @@ export const projects: IProject[] = [
     repoUrl: "https://github.com/bhiri-achraf/drive-front",
     liveUrl: "https://drive.207-11-163-143.sslip.io",
   },
+  {
+    title: "Jobsearch API",
+    description:
+      "Hiring platform backend: candidate profiles and CVs, companies and job posts, applications with a status workflow, timed online tests, interviews, notifications and AI matching of CVs to jobs.",
+    year: 2026,
+    kind: "backend",
+    mainTech: "Spring Boot",
+    stack: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "Docker"],
+    repoUrl: "https://github.com/bhiri-achraf/job-search",
+  },
+  {
+    title: "Jobsearch App",
+    description:
+      "Job board for candidates and employers: job search, applications and tests for candidates; a hiring pipeline, test grading and interview planning for employers; an admin area.",
+    year: 2026,
+    kind: "frontend",
+    mainTech: "Angular",
+    stack: ["Angular", "TypeScript", "Tailwind"],
+    repoUrl: "https://github.com/bhiri-achraf/jobsearch-front",
+    liveUrl: "https://jobs.207-11-163-143.sslip.io",
+  },
 ];
