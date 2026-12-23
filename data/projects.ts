@@ -75,4 +75,25 @@ export const projects: IProject[] = [
     repoUrl: "https://github.com/bhiri-achraf/jobsearch-front",
     liveUrl: "https://jobs.207-11-163-143.sslip.io",
   },
+  {
+    title: "ERP API",
+    description:
+      "Company management backend: purchasing, sales, stock, invoices, payments, returns and credit notes. Every document writes its own double-entry journal entry, and stock is a ledger of movements.",
+    year: 2026,
+    kind: "backend",
+    mainTech: "Spring Boot",
+    stack: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "Docker"],
+    repoUrl: "https://github.com/bhiri-achraf/erp",
+  },
+  {
+    title: "ERP App",
+    description:
+      "Back office for the ERP API: dashboard, purchase and sales orders, deliveries, invoicing, stock levels, trial balance, employees and users with roles.",
+    year: 2026,
+    kind: "frontend",
+    mainTech: "Angular",
+    stack: ["Angular", "TypeScript", "Tailwind"],
+    repoUrl: "https://github.com/bhiri-achraf/erp-front",
+    liveUrl: "https://erp.207-11-163-143.sslip.io",
+  },
 ];
