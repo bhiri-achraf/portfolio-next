@@ -8,7 +8,7 @@ export default function Projects() {
         <span className="text-sm font-medium uppercase tracking-widest text-accent">Portfolio</span>
         <h2 className="text-4xl font-semibold tracking-tight md:text-5xl">My Latest Projects</h2>
         <p className="max-w-xl text-zinc-600">
-          A complete e-commerce platform, built end to end: the API, the admin back-office and the storefront.
+          Full-stack apps built end to end, from the API to the interface: an online store, cloud storage, a hiring platform, an ERP and live trolley tracking.
         </p>
       </div>
 
