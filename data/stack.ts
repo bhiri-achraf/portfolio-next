@@ -1,6 +1,7 @@
 import { FaAws } from "react-icons/fa";
 import {
   SiAngular,
+  SiApachekafka,
   SiDocker,
   SiEspressif,
   SiFirebase,
@@ -18,6 +19,7 @@ import {
   SiPython,
   SiReact,
   SiReactivex,
+  SiRedis,
   SiSpringboot,
   SiSpringsecurity,
   SiTailwindcss,
@@ -49,6 +51,8 @@ export const techIcons: Record<string, IStackItem> = Object.fromEntries(
     { name: "Python", icon: SiPython, color: "#3776AB" },
     { name: "Flask", icon: SiFlask, color: "#000000" },
     { name: "MQTT", icon: SiMqtt, color: "#660066" },
+    { name: "Kafka", icon: SiApachekafka, color: "#000000" },
+    { name: "Redis", icon: SiRedis, color: "#FF4438" },
     { name: "ESP32", icon: SiEspressif, color: "#E7352C" },
     { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
     { name: "npm", icon: SiNpm, color: "#CB3837" },

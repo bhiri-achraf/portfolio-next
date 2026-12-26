@@ -96,4 +96,25 @@ export const projects: IProject[] = [
     repoUrl: "https://github.com/bhiri-achraf/erp-front",
     liveUrl: "https://erp.207-11-163-143.sslip.io",
   },
+  {
+    title: "Tracking API",
+    description:
+      "Live trolley tracking backend: GPS positions arrive over MQTT, pass through Kafka and reach the map over WebSocket. PostGIS checks the zones and opens an alert when a trolley leaves them.",
+    year: 2026,
+    kind: "backend",
+    mainTech: "Spring Boot",
+    stack: ["Java", "Spring Boot", "Kafka", "MQTT", "PostgreSQL", "Redis", "Docker"],
+    repoUrl: "https://github.com/bhiri-achraf/tracking",
+  },
+  {
+    title: "Tracking App",
+    description:
+      "Live map for the Tracking API: trolleys that move in real time (simulated in the demo), zones, alerts when a trolley leaves its zones, and the route of past trips.",
+    year: 2026,
+    kind: "frontend",
+    mainTech: "Angular",
+    stack: ["Angular", "TypeScript", "Tailwind"],
+    repoUrl: "https://github.com/bhiri-achraf/tracking-front",
+    liveUrl: "https://tracking.207-11-163-143.sslip.io",
+  },
 ];
